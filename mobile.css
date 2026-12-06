@@ -1,0 +1,25 @@
+/* Small-screen layout. The product, barcode and keyboard follow reading order. */
+body{background:#f4f6f9;color:#112e49}
+header{position:sticky;top:0;z-index:2;border-color:#dbe3e9}
+.top,main{padding-inline:clamp(14px,4vw,22px)}
+.top{height:62px}.brand{gap:10px}.brand img{width:86px}.brand b{font-size:12px;padding-left:9px}
+.balance{flex-direction:column;align-items:flex-end;gap:0;line-height:1.25;background:transparent;padding:0;color:#174a38;font-size:12px}.balance strong{font-size:20px}
+main{padding-top:20px;padding-bottom:max(26px,env(safe-area-inset-bottom))}
+h1{font-size:clamp(28px,7.2vw,42px);letter-spacing:-.055em}main>p{margin:7px 0 14px;font-size:14px;max-width:54ch}
+.progress{margin:12px 0;font-size:13px;gap:12px}.track i{height:5px}
+.card{grid-template-columns:minmax(0,1fr);border-radius:18px;border-color:#d6dfe6}
+.scene{height:clamp(145px,24svh,218px);min-height:0;background:white;padding:10px 20px;border-bottom:1px solid #e1e7ec}
+.scene img{width:100%;height:100%;max-height:none;object-fit:contain;transform:none}.category{left:12px;top:12px;background:#ecf5f5;border-color:#d7e7e7}
+.panel{min-width:0;padding:16px 18px 18px}.panel h2{font-size:25px;line-height:1.1}.meta{margin:4px 0 10px}
+.ticket{background:#fff;border-color:#a6b7c1;padding:8px;margin:8px 0 12px}.ticket img{height:38px;width:min(230px,95%)}.ticket b{font-size:17px}.panel label{font-size:14px;margin:0 0 5px}
+input,button{min-height:46px;font-size:16px}input{scroll-margin-top:75px}.panel button{margin-top:9px}.finish{width:100%}small{font-size:12px}dialog{max-width:calc(100% - 28px)}
+@media(min-width:720px){.top{height:76px}.brand img{width:116px}.balance{flex-direction:row;align-items:center;gap:10px}main{padding-top:40px}h1{font-size:50px}main>p{font-size:16px}.progress{margin:23px 0 16px}.card{grid-template-columns:1fr 1fr}.scene{height:100%;min-height:380px;border-bottom:0;border-right:1px solid #e1e7ec;padding:38px}.scene img{max-height:315px}.panel{padding:30px}.panel h2{font-size:32px}.ticket{padding:14px;margin:16px 0}.ticket img{height:48px}}
+.welcome{max-width:620px;margin:4px auto 0;background:#fff;border:1px solid #d6dfe6;border-top:5px solid #18606b;border-radius:18px;padding:clamp(20px,5vw,44px)}.welcome h1{max-width:12ch}.welcome p{margin:12px 0}.welcome ol{padding-left:24px;margin:20px 0}.welcome li{padding:7px 0 7px 4px}.welcome li::marker{color:#236c72;font-weight:bold}.welcome small{font-size:14px}.welcome button{margin-top:18px}button:disabled{opacity:.55;cursor:wait}
+@keyframes pop-in{0%{opacity:0;transform:translateY(18px) scale(.94)}75%{transform:translateY(-2px) scale(1.012)}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:pop-in .36s ease-out both}dialog[open]::backdrop{animation:veil .28s ease-out}@keyframes veil{from{opacity:0}to{opacity:1}}}
+.finish select{width:100%;min-height:48px;font:inherit;border-radius:10px;border:1px solid #99afb8;padding:10px;color:#112f42;background:white}
+.opening-photo{margin:0 0 18px}.opening-photo img{display:block;width:100%;height:auto;max-height:265px;aspect-ratio:2.15;object-fit:cover;object-position:center 42%;border-radius:10px}.opening-photo figcaption{margin-top:4px;font-size:12px;color:#506872}.opening-photo a{color:inherit}
+
+.welcome{display:grid;gap:16px;justify-items:center;max-width:620px;padding:0;background:transparent;border:0;text-align:center}.welcome h1{max-width:24ch;margin:0;font-size:clamp(26px,5.8vw,42px);line-height:1.1}.welcome vturb-smartplayer{width:min(100%,400px,34svh)!important;overflow:hidden;border-radius:12px}.welcome button{max-width:400px;margin:0}
+
+.top .balance{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:0 9px;color:#145640;background:#e2f4e9;border:1px solid #afd9c1;padding:5px 12px;border-radius:12px;font-size:12px}.balance::before{content:"R";grid-row:span 2;font-size:17px;font-weight:bold;border:2px solid #519276;border-radius:50%;width:25px;height:25px;display:grid;place-items:center}.balance strong{font-size:20px;font-variant-numeric:tabular-nums}
